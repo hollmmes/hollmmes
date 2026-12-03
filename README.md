@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://demirkilic.com.tr/"><img src="./demirkilic-ascii.gif" width="46%" alt="demirkilic.com.tr" /></a>
-  <a href="https://giresun.dev/"><img src="./giresun-ascii.gif" width="46%" alt="giresun.dev" /></a>
+  <a href="https://demirkilic.com.tr/"><img src="./demirkilic-ascii.png" width="46%" alt="demirkilic.com.tr" /></a>
+  <a href="https://giresun.dev/"><img src="./giresun-ascii.png" width="46%" alt="giresun.dev" /></a>
 </p>
 
 <p align="center">
