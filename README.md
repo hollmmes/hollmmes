@@ -1,61 +1,51 @@
-<h1 align="center">Ben Tufancan.</h1>
+<h1 align="center">Ben Tufancan Demirkılıç.</h1>
 
 <p align="center">
-  İzmir/Türkiye merkezli full-stack geliştirici ve bağımsız oyun yapımcısı.<br/>
-  Gündüz başkalarının sitelerini ayakta tutuyorum, gece kendi oyunumu yapıyorum.<br/>
-  <b><a href="https://domesticgoose.studio">Domestic Goose Studio</a></b> kurucusuyum — evet, bu bir şirket adı ve hayır, pişman değilim.
+  <strong>Full-stack geliştirici ve bağımsız oyun yapımcısı</strong><br />
+  Gündüz başkalarının sitelerini ayakta tutuyorum, gece kendi oyunumu yapıyorum.
+</p>
+
+<h2 align="center">WHY NOT Industries</h2>
+
+<p align="center">
+  <img src="./WHY-NOT-Industries-ASCII-Seffaf.gif" width="660" alt="WHY NOT Industries animasyonlu ASCII logosu" />
 </p>
 
 <p align="center">
-  <a href="https://demirkilic.com.tr">
-    <img src="https://img.shields.io/badge/🌐 demirkilic.com.tr-000000?style=for-the-badge" />
+  Bağımsız oyun stüdyom. Oyun prototipleri geliştiriyor, atmosfer ve oynanış üzerine çalışıyorum.<br />
+  Şu sıralar gerçekliğin sürekli değiştiği bir psikolojik korku oyunu olan <strong>Shattered Dimensions</strong> üzerinde çalışıyorum.
+</p>
+
+<p align="center">
+  <a href="https://store.steampowered.com/app/3573900/">Shattered Dimensions’ı Steam’de incele ↗</a>
+</p>
+
+<h2 align="center">Yazılım şirketim</h2>
+
+<p align="center">
+  <a href="https://giresun.dev/">
+    <img src="./giresun-dev-ASCII-Seffaf.gif" width="500" alt="giresun.dev" />
   </a>
-  &nbsp;
-  <a href="https://store.steampowered.com/app/3573900/_Paralanm_Boyutlar/">
-    <img src="https://img.shields.io/badge/Steam-Shattered%20Dimensions-1b2838?style=for-the-badge&logo=steam&logoColor=white" />
+</p>
+
+<p align="center">
+  Giresun’dan özel web uygulamaları, yönetim panelleri ve kendi altyapınızda çalışabilen yapay zekâ çözümleri geliştiriyorum.
+</p>
+
+<h2 align="center">Kişisel sitem</h2>
+
+<p align="center">
+  <a href="https://demirkilic.com.tr/">
+    <img src="./demirkilic-com-tr-ASCII-Seffaf.gif" width="500" alt="demirkilic.com.tr" />
   </a>
 </p>
 
 <p align="center">
-  <img src="./WHY-NOT-Industries-ASCII.gif" alt="WHY NOT Industries animasyonlu ASCII logosu" width="720" />
+  Beni tanımak, projelerime göz atmak ve bana ulaşmak için kişisel adresim.
 </p>
 
----
-
-## Peki ne yapıyorum tam olarak?
-
-WordPress ile web siteleri geliştiriyorum — CMS, özel temalar, eklentiler, "neden çalışmıyor" soruları. Bunun yanında Electron ile masaüstü web uygulamaları da yapıyorum çünkü bazen tarayıcı yetmez, ama native de istemiyorsunuzdur.
-
-Akşamları ise s&box öğrenip [Shattered Dimensions](https://store.steampowered.com/app/3573900/_Paralanm_Boyutlar/) üzerinde çalışıyorum. Oyun geliştirme "sadece kod yazmak" gibi görünüyor ama aslında %40 kod, %60 "neden bu fizik motoru böyle davranıyor" sorusuna cevap aramak.
-
-Geleneklere meydan okumaktan keyif alıyorum. Ya da en azından deniyorum.
-
----
-
-## ⚡ Araçlar & Teknolojiler
+<h2 align="center">Kullandığım araçlar</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/s%26box-000000?style=for-the-badge&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub İstatistikleri
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hollmmes&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hollmmes&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
----
-
-<p align="center">
-  Eğer buraya kadar okuduysanız, ya çok meraklısınızdır ya da çok sıkılıyorsunuzdur.<br/>
-  Her iki durumda da hoş geldiniz.
+  <code>WordPress</code> · <code>PHP</code> · <code>JavaScript</code> · <code>Electron</code> · <code>C#</code> · <code>s&amp;box</code> · <code>Python</code>
 </p>
