@@ -16,6 +16,10 @@
   </a>
 </p>
 
+<p align="center">
+  <img src="./WHY-NOT-Industries-ASCII.gif" alt="WHY NOT Industries animasyonlu ASCII logosu" width="720" />
+</p>
+
 ---
 
 ## Peki ne yapıyorum tam olarak?
